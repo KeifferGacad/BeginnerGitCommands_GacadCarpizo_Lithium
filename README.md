@@ -11,6 +11,6 @@ This project will help programming beginners familiarize themselves with basic g
 
 ## Helpful Learning Resources
 
-- [Pro Git book](https://git-scm.com/book): free and thorough
+- [Pro Git book](https://git-scm.com/book): free and understandable
 - [GitHub Skills](https://skills.github.com): interactive courses
 - [Learn Git Branching](https://learngitbranching.js.org): visual practice
