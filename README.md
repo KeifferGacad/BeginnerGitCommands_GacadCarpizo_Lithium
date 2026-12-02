@@ -8,3 +8,9 @@ This project will help programming beginners familiarize themselves with basic g
 - Pull before you push to avoid surprises.
 - Create a branch for every new feature or fix.
 - Never commit passwords or secrets. Use `.gitignore`.
+
+## Helpful Learning Resources
+
+- [Pro Git book](https://git-scm.com/book): free and thorough
+- [GitHub Skills](https://skills.github.com): interactive courses
+- [Learn Git Branching](https://learngitbranching.js.org): visual practice
